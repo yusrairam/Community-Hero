@@ -1,0 +1,6 @@
+{
+  "name": "Community Hero - Hyperlocal Problem Solver",
+  "description": "A platform enabling citizens to report, validate, track, and resolve community issues through collaboration, data, and intelligent automation.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
