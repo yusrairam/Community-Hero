@@ -75,13 +75,9 @@ The platform leverages Google's Gemini AI to automatically understand reports, c
 ## Live Demo
 
 **Application:**
-(Add your deployed application URL here)
 
+https://community-hero-hyperlocal-problem-solver-116234209082.asia-southeast1.run.app
 ---
-
-## GitHub Repository
-
-(Add your GitHub repository URL here)
 
 ---
 
